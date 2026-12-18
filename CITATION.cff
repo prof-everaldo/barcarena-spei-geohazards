@@ -33,17 +33,3 @@ abstract: >-
   analysis, ENSO and tropical Atlantic modulation, rain-gauge validation, and a
   climatological and ENSO-conditioned preventive hazard calendar.
 references:
-  - type: article
-    authors:
-      - family-names: Xavier
-        given-names: Alexandre C.
-      - family-names: Scanlon
-        given-names: Bridget R.
-      - family-names: King
-        given-names: Carey W.
-      - family-names: Alves
-        given-names: Aline I.
-    title: "New improved Brazilian daily weather gridded data (1961-2020)"
-    journal: "International Journal of Climatology"
-    year: 2022
-    doi: 10.1002/joc.7731
