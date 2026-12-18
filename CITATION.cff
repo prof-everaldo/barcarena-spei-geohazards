@@ -6,15 +6,15 @@ date-released: 2026-12-31   # ajustar na data do depósito
 license: MIT
 type: software
 authors:
-  - family-names: "[SOBRENOME DO AUTOR]"
-    given-names: "[NOME DO AUTOR]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-    affiliation: "[INSTITUIÇÃO / PROGRAMA]"
-  - family-names: "[SOBRENOME DO ORIENTADOR]"
-    given-names: "[NOME DO ORIENTADOR]"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
-    affiliation: "[INSTITUIÇÃO / PROGRAMA]"
-repository-code: "https://github.com/[USUARIO]/barcarena-spei-geohazards"
+  - family-names: "Barbosa"
+    given-names: "Victor Moreira"
+    orcid: "https://orcid.org/0009-0007-5486-6618"
+    affiliation: "Universidade Federal do Para, Programa de Pos-Graduacao em Gestao de Risco e Desastre na Amazonia"
+  - family-names: "de Souza"
+    given-names: "Everaldo Barreiros"
+    orcid: "https://orcid.org//0000-0001-6045-0984  "
+    affiliation: "Universidade Federal do Para, Programa de Pos-Graduacao em Gestao de Risco e Desastre na Amazonia"
+repository-code: "https://github.com/prof-everaldo/barcarena-spei-geohazards"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.XXXXXXX"
