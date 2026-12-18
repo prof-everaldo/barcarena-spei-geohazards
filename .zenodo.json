@@ -4,14 +4,14 @@
   "description": "<p>R pipeline of the GeoHazards article. From the BR-DWGD gridded data (1985-2025) it characterizes wet (SPEI-1 &ge; +1) and dry (SPEI-3 &le; -1) hydroclimatic hazards for an industrial hub in Barcarena (Par&aacute;, Brazil): physical thresholds, monthly probability, run-theory events, trends with field significance, ENSO and tropical Atlantic modulation, rain-gauge validation, and a climatological and ENSO-conditioned preventive calendar. Modules 10 and 11 regenerate the article figures and tables and a report that checks every number of the manuscript.</p>",
   "creators": [
     {
-      "name": "[SOBRENOME], [NOME]",
-      "affiliation": "[INSTITUIÇÃO]",
+      "name": "Barbosa, Victor Moreira",
+      "affiliation": "Universidade Federal do Para / PPG Gestão de Risco e Desastre na Amazonia",
       "orcid": "0000-0000-0000-0000"
     },
     {
-      "name": "[SOBRENOME ORIENTADOR], [NOME]",
-      "affiliation": "[INSTITUIÇÃO]",
-      "orcid": "0000-0000-0000-0000"
+      "name": "de Souza, Everaldo Barreiros",
+      "affiliation": "Universidade Federal do Para / PPG Gestão de Risco e Desastre na Amazonia",
+      "orcid": "0000-0001-6045-0984"
     }
   ],
   "license": "MIT",
