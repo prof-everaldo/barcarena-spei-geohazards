@@ -1,0 +1,60 @@
+digraph G { graph [rankdir=TB, fontname="DejaVu Sans Condensed", fontsize=8, nodesep=0.08, ranksep=0.14, pad=0.05, newrank=true];
+ node [shape=box, fontname="DejaVu Sans Condensed", fontsize=7, margin="0.05,0.03", width=0.75, penwidth=0.7];
+ edge [color="#555555", arrowsize=0.45, penwidth=0.7];
+ subgraph cluster_S1 { label="(a) S1 — Extreme surplus,
+rainy season (Feb–May)"; labeljust=l; style="rounded"; color="#BBBBBB"; fontsize=8; margin=4;
+  S1_H [label="SPEI-1 ≥ +2: 528–611\nmm/month. Analogues: Mar\n2020 (614 mm, +2.03), May\n2009 (539 mm, +2.18).\nWetting trend Apr–Jul", fillcolor="#FDE0DD", style="filled,rounded,solid", penwidth=1.2];
+  S1_T [label="Trigger: La Niña\n(23.8% vs 10.6%\nunder El Niño;\nnot significant)", fillcolor="#ECE7F2", style="filled,rounded,dotted", penwidth=0.7];
+  S1_P1 [label="High monthly\nvolume with\nunresolved sub-\nmonthly\nconcentration", fillcolor="#FFF7BC", style="filled,rounded,solid", penwidth=0.7];
+  S1_P2 [label="Rising levels in\nponds and\nreservoirs;\nreduced freeboard", fillcolor="#FFF7BC", style="filled,rounded,solid", penwidth=0.7];
+  S1_D1 [label="SA1/SA2: demand\non storage,\npumping and\ntreatment", fillcolor="#DEEBF7", style="filled,rounded,solid", penwidth=0.7];
+  S1_D2 [label="SA6: reliance on\npower and pumping\nunder peak demand", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S1_D3 [label="SA3/SA7: loading\nstoppages,\nerosion, access\nloss", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S1_I1 [label="Contingency plans\nactivated; runoff\nand receiving-\nwater quality", fillcolor="#E5F5E0", style="filled,rounded,dashed", penwidth=0.7];
+  S1_H -> S1_P1 [style=solid];
+  S1_H -> S1_P2 [style=solid];
+  S1_T -> S1_H [style=dotted];
+  S1_P1 -> S1_P2 [style=solid];
+  S1_P2 -> S1_D1 [style=solid];
+  S1_P2 -> S1_D3 [style=dashed];
+  S1_D1 -> S1_D2 [style=dashed];
+  S1_D1 -> S1_I1 [style=dashed];
+ }
+ subgraph cluster_S2 { label="(b) S2 — Persistent surplus under
+La Niña, less rainy season (Jun–Nov)"; labeljust=l; style="rounded"; color="#BBBBBB"; fontsize=8; margin=4;
+  S2_H [label="SPEI-1 ≥ +1 in consecutive\nmonths: 136–254 mm/month.\nAnalogues: Jul–Nov 2021\n(severity 8.66), Sep–Dec\n2022", fillcolor="#FDE0DD", style="filled,rounded,solid", penwidth=1.2];
+  S2_T [label="Trigger: La Niña\n(23.9% vs 7.6%\nunder El Niño; p\n= 0.020)", fillcolor="#ECE7F2", style="filled,rounded,solid", penwidth=0.7];
+  S2_P1 [label="No dry-season\nwater recession", fillcolor="#FFF7BC", style="filled,rounded,solid", penwidth=0.7];
+  S2_P2 [label="Reservoirs and\nponds not drawn\ndown", fillcolor="#FFF7BC", style="filled,rounded,dashed", penwidth=0.7];
+  S2_D1 [label="SA1/SA2: next\nrainy season\nstarts with\nreduced storage", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S2_D2 [label="SA7: dry-season\nworks and\nmaintenance\npostponed", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S2_I1 [label="Sequential\ncompound risk: S2\nfollowed by S1", fillcolor="#E5F5E0", style="filled,rounded,dashed", penwidth=0.7];
+  S2_T -> S2_H [style=solid];
+  S2_H -> S2_P1 [style=solid];
+  S2_P1 -> S2_P2 [style=dashed];
+  S2_P2 -> S2_D1 [style=dashed];
+  S2_H -> S2_D2 [style=dashed];
+  S2_D1 -> S2_I1 [style=dashed];
+ }
+ subgraph cluster_S3 { label="(c) S3 — Intense seasonal drought
+under El Niño (Sep–Nov)"; labeljust=l; style="rounded"; color="#BBBBBB"; fontsize=8; margin=4;
+  S3_H [label="SPEI-3 ≤ −2: D3 of −258 to\n−335 mm. Analogues: Sep\n2015–Feb 2016 (severity\n10.64), Aug–Nov 2024 (peak\n−2.40)", fillcolor="#FDE0DD", style="filled,rounded,solid", penwidth=1.2];
+  S3_T [label="Triggers\n(Jun–Nov): El\nNiño (31.8% vs\n11.0% neutral; p\n= 0.003); north\nAtlantic gradient\n(26.3% vs 6.5%; p\n= 0.015)", fillcolor="#ECE7F2", style="filled,rounded,solid", penwidth=0.7];
+  S3_P1 [label="Absolute deficit;\nlower flows and\nlevels in water\nsources", fillcolor="#FFF7BC", style="filled,rounded,solid", penwidth=0.7];
+  S3_P2 [label="Drying of exposed\nresidues and\nstockpiles", fillcolor="#FFF7BC", style="filled,rounded,dashed", penwidth=0.7];
+  S3_D1 [label="SA5: pressure on\nintake and\nstorage", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S3_D2 [label="SA1/SA3: wind-\nblown dust", fillcolor="#DEEBF7", style="filled,rounded,dashed", penwidth=0.7];
+  S3_D3 [label="SA2: lower\ndilution in small\nreceiving waters", fillcolor="#DEEBF7", style="filled,rounded,dotted", penwidth=0.7];
+  S3_I1 [label="Water-use\nconflicts; air-\nand effluent-\nquality\nrequirements", fillcolor="#E5F5E0", style="filled,rounded,dotted", penwidth=0.7];
+  S3_T -> S3_H [style=solid];
+  S3_H -> S3_P1 [style=solid];
+  S3_H -> S3_P2 [style=dashed];
+  S3_P1 -> S3_D1 [style=dashed];
+  S3_P2 -> S3_D2 [style=dashed];
+  S3_P1 -> S3_D3 [style=dotted];
+  S3_D1 -> S3_I1 [style=dotted];
+  S3_D2 -> S3_I1 [style=dotted];
+ }
+ LEG [shape=plaintext, fontsize=7, label=<<TABLE BORDER="0" CELLSPACING="5"><TR><TD BGCOLOR="#FDE0DD" BORDER="1" CELLPADDING="4">Hazard (result)</TD><TD BGCOLOR="#ECE7F2" BORDER="1" CELLPADDING="4">Seasonal trigger</TD><TD BGCOLOR="#FFF7BC" BORDER="1" CELLPADDING="4">Physical process</TD><TD BGCOLOR="#DEEBF7" BORDER="1" CELLPADDING="4">System effect (archetype SA)</TD><TD BGCOLOR="#E5F5E0" BORDER="1" CELLPADDING="4">Indirect consequence</TD></TR><TR><TD BORDER="0" COLSPAN="5">Confidence (borders and arrows): solid = high, dashed = medium, dotted = low</TD></TR></TABLE>>];
+ S2_I1 -> LEG [style=invis];
+}

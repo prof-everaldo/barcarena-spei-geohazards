@@ -1,0 +1,42 @@
+digraph G {
+ graph [rankdir=LR, fontname="DejaVu Sans Condensed", fontsize=8, nodesep=0.13, ranksep=0.12, pad=0.05, compound=true, newrank=true];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans Condensed", fontsize=7, margin="0.07,0.04", fillcolor="#FFFFFF", color="#555555", width=1.0, penwidth=0.7];
+ edge [fontname="DejaVu Sans Condensed", color="#444444", arrowsize=0.5, penwidth=0.8];
+ subgraph cluster_in { label="1. Inputs"; margin=4; style="rounded,filled"; fillcolor="#F2F2F2"; color="#BBBBBB";
+   d1 [label="BR-DWGD v3.2.4\n0.1° P and ETo\n(FAO-56), 1985–2025"];
+   d2 [label="ANA rain gauge\nmonthly P"];
+   d3 [label="Climate indices\nMEI.v2, RONI, Niño 4,\nNiño 1+2, TNA, TSA"];
+   v1 [label="Validation [M06]\ngauge vs grid;\nSNHT, Buishand, Pettitt", style="rounded,filled,dashed", fillcolor="#FAFAFA"];
+ }
+ subgraph cluster_a { label="2. Index and hazards\n[M01–M02]"; margin=4; style="rounded,filled"; fillcolor="#DEEBF7"; color="#9ECAE1";
+   a1 [label="D = P − ETo\nregional mean\n+ 10 grid cells"];
+   a2 [label="SPEI-1 and SPEI-3\nlog-logistic (ub-PWM)"];
+   a3 [label="Hazards\nwet: SPEI-1 ≥ +1\ndry: SPEI-3 ≤ −1"];
+   a4 [label="Physical thresholds\nP and D3 in mm\n(empirical inversion)"];
+ }
+ subgraph cluster_b { label="3. Hazard statistics\n[M02, M04]"; margin=4; style="rounded,filled"; fillcolor="#E5F5E0"; color="#A1D99B";
+   b1 [label="Monthly probability\nbootstrap 95% CI;\n1985–2004 vs\n2005–2025"];
+   b2 [label="Events (run theory)\nduration, severity,\nreturn period"];
+   b3 [label="Trends\nMann–Kendall\n(Hamed–Rao), Sen\nslope, Pettitt"];
+   b4 [label="Field significance\nWalker, Wilks FDR,\nMonte Carlo (10,000)"];
+ }
+ subgraph cluster_c { label="4. Climate drivers\n[M03]"; margin=4; style="rounded,filled"; fillcolor="#FEE6CE"; color="#FDAE6B";
+   c1 [label="Spearman ρ by month\nBH-FDR (q < 0.10)"];
+   c2 [label="Conditional probability\nENSO (RONI ±0.5 °C)\nTNA − TSA (±0.5 SD)\nFisher's exact test"];
+ }
+ subgraph cluster_e { label="5. Operational calendar\n[M05, M09]"; margin=4; style="rounded,filled"; fillcolor="#F2E5F7"; color="#C9A3D9";
+   e1 [label="Climatological calendar\nrecent probability ×\nmagnitude → four levels"];
+   e2 [label="ENSO-conditioned calendar\n±1 class if phase/\nclimatology ≥ 1.5 or\n≤ 0.67 and p < 0.05"];
+   r1 [label="Report [M08]\ntables, figures, key results", fillcolor="#F7F7F7"];
+ }
+ {rank=same; d1; d2; d3; v1;}
+ {rank=same; a1; a2; a3; a4;}
+ {rank=same; b1; b2; b3; b4;}
+ {rank=same; c1; c2;}
+ {rank=same; e1; e2; r1;}
+ v1 -> d3 -> d2 -> d1 [style=invis]; a4 -> a3 -> a2 -> a1 [dir=back]; b4 -> b3 -> b2 -> b1 [style=invis]; c2 -> c1 [style=invis]; r1 -> e2 -> e1 [dir=back];
+ d2 -> a3 [ltail=cluster_in, lhead=cluster_a];
+ a2 -> b3 [ltail=cluster_a, lhead=cluster_b];
+ b2 -> c2 [ltail=cluster_b, lhead=cluster_c, label="", fontsize=7];
+ c1 -> e2 [ltail=cluster_c, lhead=cluster_e];
+}

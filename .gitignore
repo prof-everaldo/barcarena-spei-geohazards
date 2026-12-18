@@ -1,0 +1,13 @@
+# saídas e dados (não versionar)
+saidas/
+tests/saidas_teste/
+tests/dados_sinteticos/
+dados/BR-DWGD/
+dados/IBGE/
+dados/estacao/
+*.nc
+*.tif
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

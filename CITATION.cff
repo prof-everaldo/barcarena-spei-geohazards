@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o com os metadados abaixo."
+title: "barcarena-spei-geohazards: R pipeline from SPEI hazards to an ENSO-conditioned preventive calendar for an industrial hub in the eastern Amazon"
+version: 1.0.0
+date-released: 2026-12-31   # ajustar na data do depósito
+license: MIT
+type: software
+authors:
+  - family-names: "[SOBRENOME DO AUTOR]"
+    given-names: "[NOME DO AUTOR]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "[INSTITUIÇÃO / PROGRAMA]"
+  - family-names: "[SOBRENOME DO ORIENTADOR]"
+    given-names: "[NOME DO ORIENTADOR]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "[INSTITUIÇÃO / PROGRAMA]"
+repository-code: "https://github.com/[USUARIO]/barcarena-spei-geohazards"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - SPEI
+  - climate hazards
+  - Natech
+  - Amazon
+  - Barcarena
+  - BR-DWGD
+  - disaster risk management
+abstract: >-
+  R pipeline that maps monthly wet (SPEI-1 >= +1) and seasonal dry (SPEI-3 <= -1)
+  climate hazards over the Barcarena industrial hub (Pará, Brazil) from the BR-DWGD
+  gridded dataset (1985-2025), with physical thresholds, trend and field significance
+  analysis, ENSO and tropical Atlantic modulation, rain-gauge validation, and a
+  climatological and ENSO-conditioned preventive hazard calendar.
+references:
+  - type: article
+    authors:
+      - family-names: Xavier
+        given-names: Alexandre C.
+      - family-names: Scanlon
+        given-names: Bridget R.
+      - family-names: King
+        given-names: Carey W.
+      - family-names: Alves
+        given-names: Aline I.
+    title: "New improved Brazilian daily weather gridded data (1961-2020)"
+    journal: "International Journal of Climatology"
+    year: 2022
+    doi: 10.1002/joc.7731
